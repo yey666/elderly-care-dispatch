@@ -34,3 +34,6 @@ knife4j:
   enable: true
   setting:
     language: zh_cn
+
+file:
+  upload-path: K:/homeWork/backend-work/ElderlyCareDispatch/uploads/
